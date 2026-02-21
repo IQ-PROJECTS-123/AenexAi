@@ -33,13 +33,22 @@ namespace aenexai
         protected global::System.Web.UI.HtmlControls.HtmlForm form1;
 
         /// <summary>
-        /// btnLoginLogout control.
+        /// _literalnavdesktop control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnLoginLogout;
+        protected global::System.Web.UI.WebControls.Literal _literalnavdesktop;
+
+        /// <summary>
+        /// _literalnavmobile control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Literal _literalnavmobile;
 
         /// <summary>
         /// ContentPlaceHolder1 control.

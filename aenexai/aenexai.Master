@@ -39,74 +39,15 @@
             </div>
         </div>
         <!--  NAVBAR  -->
-        <header class="sticky top-0 z-50 bg-white shadow">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="flex justify-between items-center h-16">
+        <nav class="hidden lg:flex items-center space-x-8 font-medium">
+            <asp:Literal ID="_literalnavdesktop" runat="server"></asp:Literal>
+        </nav>
 
-                    <!-- LOGO -->
-                    <a href="Default.aspx" class="text-2xl font-bold">
-                        <span class="text-gray-900">Aenex</span><span class="text-blue-600">AI</span>
-                    </a>
-
-                    <!-- DESKTOP MENU -->
-                    <nav class="hidden lg:flex items-center space-x-8 font-medium">
-                        <a href="Default.aspx" class="hover:text-blue-600">Home</a>
-                        <a href="About.aspx" class="hover:text-blue-600">About Us</a>
-
-                        <!-- Services -->
-                        <div class="relative group">
-                            <button class="hover:text-blue-600 flex items-center gap-1">
-                                Services <i class="fa-solid fa-chevron-down text-xs"></i>
-                            </button>
-                            <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-lg mt-3 w-56">
-                                <a href="Web-Development.aspx" class="block px-4 py-2 hover:bg-gray-100">Web Development</a>
-                                <a href="Software-Development.aspx" class="block px-4 py-2 hover:bg-gray-100">Software Development</a>
-                                <a href="Mobile-App-Development.aspx" class="block px-4 py-2 hover:bg-gray-100">Mobile App Development</a>
-                                <a href="AI-Automation.aspx" class="block px-4 py-2 hover:bg-gray-100">AI & Automation</a>
-                                <a href="Digital-Marketing.aspx" class="block px-4 py-2 hover:bg-gray-100">Digital Marketing</a>
-                            </div>
-                        </div>
-
-                        <!-- Technologies -->
-                        <div class="relative group">
-                            <button class="hover:text-blue-600 flex items-center gap-1">
-                                Technologies <i class="fa-solid fa-chevron-down text-xs"></i>
-                            </button>
-                            <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-lg mt-3 w-56">
-                                <span class="block px-4 py-2">ASP.NET</span>
-                                <span class="block px-4 py-2">React.js</span>
-                                <span class="block px-4 py-2">Node.js</span>
-                                <span class="block px-4 py-2">Python</span>
-                                <span class="block px-4 py-2">AI / ML</span>
-                            </div>
-                        </div>
-
-                        <a href="Contact.aspx" class="hover:text-blue-600">Contact</a>
-                    </nav>
-
-                    <!-- LOGIN BUTTON -->
-                    <asp:Button ID="btnLoginLogout" runat="server"
-                        CssClass="hidden lg:inline-block px-6 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700 transition"
-                        OnClick="btnLoginLogout_Click" />
-
-                    <!-- MOBILE MENU ICON -->
-                    <button class="lg:hidden" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
-                        <i class="fa-solid fa-bars text-xl"></i>
-                    </button>
-                </div>
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t">
+            <div class="px-6 py-4 space-y-3 font-medium">
+                <asp:Literal ID="_literalnavmobile" runat="server"></asp:Literal>
             </div>
-
-            <!-- MOBILE MENU -->
-            <div id="mobileMenu" class="hidden lg:hidden bg-white border-t">
-                <div class="px-6 py-4 space-y-3 font-medium">
-                    <a href="Default.aspx" class="block">Home</a>
-                    <a href="About.aspx" class="block">About Us</a>
-                    <a href="Web-Development.aspx" class="block">Web Development</a>
-                    <a href="Software-Development.aspx" class="block">Software Development</a>
-                    <a href="Contact.aspx" class="block">Contact</a>
-                </div>
-            </div>
-        </header>
+        </div>
 
         <!-- PAGE CONTENT -->
         <main>
