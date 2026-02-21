@@ -1,0 +1,211 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="aenexai.master.cs" Inherits="aenexai.aenexai" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <title>AenexAI – Smart Digital & Software Solutions</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AenexAI provides web development, software solutions, AI automation and digital services." />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server" />
+</head>
+<body class="bg-white text-gray-800">
+    <form id="form1" runat="server">
+        <!-- TOP BAR  -->
+        <div class="hidden lg:block bg-gray-900 text-gray-300 text-sm">
+            <div class="max-w-7xl mx-auto px-6 py-2 flex justify-between">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-envelope text-blue-500"></i>
+                    <a href="mailto:info@aenexai.com" class="hover:text-white">info@aenexai.com
+                    </a>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-phone text-blue-500"></i>
+                    <a href="tel:+91XXXXXXXXXX" class="hover:text-white">+91-XXXXXXXXXX
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!--  NAVBAR  -->
+        <header class="sticky top-0 z-50 bg-white shadow">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex justify-between items-center h-16">
+
+                    <!-- LOGO -->
+                    <a href="Default.aspx" class="text-2xl font-bold">
+                        <span class="text-gray-900">Aenex</span><span class="text-blue-600">AI</span>
+                    </a>
+
+                    <!-- DESKTOP MENU -->
+                    <nav class="hidden lg:flex items-center space-x-8 font-medium">
+                        <a href="Default.aspx" class="hover:text-blue-600">Home</a>
+                        <a href="About.aspx" class="hover:text-blue-600">About Us</a>
+
+                        <!-- Services -->
+                        <div class="relative group">
+                            <button class="hover:text-blue-600 flex items-center gap-1">
+                                Services <i class="fa-solid fa-chevron-down text-xs"></i>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-lg mt-3 w-56">
+                                <a href="Web-Development.aspx" class="block px-4 py-2 hover:bg-gray-100">Web Development</a>
+                                <a href="Software-Development.aspx" class="block px-4 py-2 hover:bg-gray-100">Software Development</a>
+                                <a href="Mobile-App-Development.aspx" class="block px-4 py-2 hover:bg-gray-100">Mobile App Development</a>
+                                <a href="AI-Automation.aspx" class="block px-4 py-2 hover:bg-gray-100">AI & Automation</a>
+                                <a href="Digital-Marketing.aspx" class="block px-4 py-2 hover:bg-gray-100">Digital Marketing</a>
+                            </div>
+                        </div>
+
+                        <!-- Technologies -->
+                        <div class="relative group">
+                            <button class="hover:text-blue-600 flex items-center gap-1">
+                                Technologies <i class="fa-solid fa-chevron-down text-xs"></i>
+                            </button>
+                            <div class="absolute hidden group-hover:block bg-white shadow-lg rounded-lg mt-3 w-56">
+                                <span class="block px-4 py-2">ASP.NET</span>
+                                <span class="block px-4 py-2">React.js</span>
+                                <span class="block px-4 py-2">Node.js</span>
+                                <span class="block px-4 py-2">Python</span>
+                                <span class="block px-4 py-2">AI / ML</span>
+                            </div>
+                        </div>
+
+                        <a href="Contact.aspx" class="hover:text-blue-600">Contact</a>
+                    </nav>
+
+                    <!-- LOGIN BUTTON -->
+                    <asp:Button ID="btnLoginLogout" runat="server"
+                        CssClass="hidden lg:inline-block px-6 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700 transition"
+                        OnClick="btnLoginLogout_Click" />
+
+                    <!-- MOBILE MENU ICON -->
+                    <button class="lg:hidden" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- MOBILE MENU -->
+            <div id="mobileMenu" class="hidden lg:hidden bg-white border-t">
+                <div class="px-6 py-4 space-y-3 font-medium">
+                    <a href="Default.aspx" class="block">Home</a>
+                    <a href="About.aspx" class="block">About Us</a>
+                    <a href="Web-Development.aspx" class="block">Web Development</a>
+                    <a href="Software-Development.aspx" class="block">Software Development</a>
+                    <a href="Contact.aspx" class="block">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <main>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+        </main>
+        <!-- ================= FOOTER ================= -->
+        <footer class="bg-gray-900 text-gray-300 mt-24">
+
+            <!-- TOP -->
+            <div class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+                <!-- BRAND -->
+                <div>
+                    <h3 class="text-3xl font-extrabold text-white mb-5 tracking-wide">AENEX<span class="text-blue-500">AI</span>
+                    </h3>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        AenexAI builds intelligent AI-driven platforms, enterprise automation systems,
+                and scalable digital solutions that accelerate business growth.
+                    </p>
+
+                    <!-- SOCIAL -->
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-blue-600 transition">
+                            <i class="fab fa-linkedin-in text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-sky-500 transition">
+                            <i class="fab fa-twitter text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-gray-700 transition">
+                            <i class="fab fa-github text-white"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-red-600 transition">
+                            <i class="fab fa-youtube text-white"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- SERVICES -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-5">Services</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-blue-400 transition">AI Foundations</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Machine Learning</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">Generative AI</a></li>
+                        <li><a href="#" class="hover:text-blue-400 transition">AI Automation & Agents</a></li>
+                    </ul>
+                </div>
+
+                <!-- QUICK LINKS -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-5">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="Default.aspx" class="hover:text-blue-400 transition">Home</a></li>
+                        <li><a href="About.aspx" class="hover:text-blue-400 transition">About Us</a></li>
+                        <li><a href="Services.aspx" class="hover:text-blue-400 transition">Services</a></li>
+                        <li><a href="Contact.aspx" class="hover:text-blue-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-5">Contact</h4>
+
+                    <div class="space-y-4 text-gray-400">
+                        <div class="flex items-center gap-3">
+                            <i class="bi bi-geo-alt-fill text-blue-500"></i>
+                            <span>India | Global Delivery</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="bi bi-envelope-fill text-blue-500"></i>
+                            <a href="mailto:info@aenexai.com" class="hover:text-blue-400 transition">info@aenexai.com
+                            </a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="bi bi-telephone-fill text-blue-500"></i>
+                            <span>+91-XXXXXXXXXX</span>
+                        </div>
+                    </div>
+
+                    <a href="Contact.aspx"
+                        class="inline-block mt-6 px-6 py-3 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-semibold transition shadow-lg">Talk to Experts
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM -->
+            <div class="border-t border-gray-800">
+                <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
+                    <p>
+                        © 2025 <span class="text-white font-semibold">AenexAI</span>. All Rights Reserved.
+                    </p>
+                    <p class="mt-2 md:mt-0">
+                        AI · Automation · Enterprise Solutions
+                    </p>
+                </div>
+            </div>
+
+        </footer>
+    </form>
+</body>
+</html>
