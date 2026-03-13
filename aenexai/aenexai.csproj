@@ -67,21 +67,94 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include=".NET MVC.aspx" />
     <Content Include="About.aspx" />
+    <Content Include="ai-application-development-maintenance.aspx" />
+    <Content Include="ai-model-training-tuning-optimization.aspx" />
+    <Content Include="AWS.aspx" />
+    <Content Include="Azure.aspx" />
+    <Content Include="BizFlowaspx.aspx" />
+    <Content Include="BluePrism.aspx" />
+    <Content Include="business-process-automation-bizflow.aspx" />
+    <Content Include="business-process-automation-nintex.aspx" />
+    <Content Include="business-process-automation-power-platform.aspx" />
+    <Content Include="Cloud Computing.aspx" />
     <Content Include="Contact.aspx" />
     <Content Include="CourseDetails.aspx" />
     <Content Include="Css\style.css" />
+    <Content Include="deep-learning-solutions-development.aspx" />
     <Content Include="Default.aspx" />
+    <Content Include="devops-automation-azure.aspx" />
+    <Content Include="DevOps.aspx" />
     <Content Include="Img\Ai!.jpg" />
     <Content Include="Img\Ai2.jpg" />
     <Content Include="Img\AI3.jpg" />
     <Content Include="Img\Ai5.jpg" />
     <Content Include="Img\AI_pic.png" />
+    <Content Include="Img\cource\360.jpg" />
+    <Content Include="Img\cource\9.jpg" />
+    <Content Include="Img\cource\asp-net-mvc-logo-net.jpg" />
+    <Content Include="Img\cource\aws.png" />
+    <Content Include="Img\cource\Biz.png" />
+    <Content Include="Img\cource\BluePrismLogo.png" />
+    <Content Include="Img\cource\cloud.jpg" />
+    <Content Include="Img\cource\dev.jpg" />
+    <Content Include="Img\cource\java.png" />
+    <Content Include="Img\cource\k2.png" />
+    <Content Include="Img\cource\micropower.jpg" />
+    <Content Include="Img\cource\microsoft-power.jpg" />
+    <Content Include="Img\cource\Microsoft_dynamics.png" />
+    <Content Include="Img\cource\Microsoft_online.png" />
+    <Content Include="Img\cource\Microsoft_Power.png" />
+    <Content Include="Img\cource\Nintex.png" />
+    <Content Include="Img\cource\PHP.png" />
+    <Content Include="Img\cource\powerapp1.png" />
+    <Content Include="Img\cource\Powerapps.png" />
+    <Content Include="Img\cource\powerbi.png" />
+    <Content Include="Img\cource\share.png" />
+    <Content Include="Img\cource\sql.png" />
+    <Content Include="Img\cource\UiPath.png" />
+    <Content Include="Img\cource\VM.jpg" />
+    <Content Include="Img\cource\vmware.png" />
     <Content Include="Img\HeroAi.jpg" />
+    <Content Include="Img\LOGO.png" />
+    <Content Include="Img\LOGO1.png" />
+    <Content Include="Img\Logo_Ai.png" />
+    <Content Include="Img\Mpa.png" />
+    <Content Include="Img\mps.jpg" />
+    <Content Include="Img\PB.png" />
+    <Content Include="Img\sharepoint.png" />
+    <Content Include="infrastructure-automation-vmware.aspx" />
+    <Content Include="Java.aspx" />
+    <Content Include="K2 Five.aspx" />
+    <Content Include="machine-learning-application-development.aspx" />
+    <Content Include="Microsoft Dynamics CRM.aspx" />
+    <Content Include="MS SQL Server.aspx" />
+    <Content Include="Nintex.aspx" />
+    <Content Include="no-code-low-code-power-platform.aspx" />
+    <Content Include="Office 365.aspx" />
+    <Content Include="PHP.aspx" />
+    <Content Include="Power Virtual Agent.aspx" />
+    <Content Include="Power-Automate.aspx" />
+    <Content Include="power-apps.aspx" />
+    <Content Include="power-bi.aspx" />
+    <Content Include="robotic-process-automation-power-platform.aspx" />
+    <Content Include="robotic-process-automation-uipath.aspx" />
     <Content Include="Services.aspx" />
+    <Content Include="sharepoint-application-development-maintenance.aspx" />
+    <Content Include="sharepoint-online.aspx" />
+    <Content Include="UiPath.aspx" />
+    <Content Include="VMware.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include=".NET MVC.aspx.cs">
+      <DependentUpon>.NET MVC.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include=".NET MVC.aspx.designer.cs">
+      <DependentUpon>.NET MVC.aspx</DependentUpon>
+    </Compile>
     <Compile Include="About.aspx.cs">
       <DependentUpon>About.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -95,6 +168,76 @@
     </Compile>
     <Compile Include="aenexai.Master.designer.cs">
       <DependentUpon>aenexai.Master</DependentUpon>
+    </Compile>
+    <Compile Include="ai-application-development-maintenance.aspx.cs">
+      <DependentUpon>ai-application-development-maintenance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ai-application-development-maintenance.aspx.designer.cs">
+      <DependentUpon>ai-application-development-maintenance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ai-model-training-tuning-optimization.aspx.cs">
+      <DependentUpon>ai-model-training-tuning-optimization.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ai-model-training-tuning-optimization.aspx.designer.cs">
+      <DependentUpon>ai-model-training-tuning-optimization.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AWS.aspx.cs">
+      <DependentUpon>AWS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AWS.aspx.designer.cs">
+      <DependentUpon>AWS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Azure.aspx.cs">
+      <DependentUpon>Azure.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Azure.aspx.designer.cs">
+      <DependentUpon>Azure.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BizFlowaspx.aspx.cs">
+      <DependentUpon>BizFlowaspx.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BizFlowaspx.aspx.designer.cs">
+      <DependentUpon>BizFlowaspx.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BluePrism.aspx.cs">
+      <DependentUpon>BluePrism.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BluePrism.aspx.designer.cs">
+      <DependentUpon>BluePrism.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="business-process-automation-bizflow.aspx.cs">
+      <DependentUpon>business-process-automation-bizflow.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="business-process-automation-bizflow.aspx.designer.cs">
+      <DependentUpon>business-process-automation-bizflow.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="business-process-automation-nintex.aspx.cs">
+      <DependentUpon>business-process-automation-nintex.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="business-process-automation-nintex.aspx.designer.cs">
+      <DependentUpon>business-process-automation-nintex.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="business-process-automation-power-platform.aspx.cs">
+      <DependentUpon>business-process-automation-power-platform.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="business-process-automation-power-platform.aspx.designer.cs">
+      <DependentUpon>business-process-automation-power-platform.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cloud Computing.aspx.cs">
+      <DependentUpon>Cloud Computing.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cloud Computing.aspx.designer.cs">
+      <DependentUpon>Cloud Computing.aspx</DependentUpon>
     </Compile>
     <Compile Include="Contact.aspx.cs">
       <DependentUpon>Contact.aspx</DependentUpon>
@@ -110,6 +253,13 @@
     <Compile Include="CourseDetails.aspx.designer.cs">
       <DependentUpon>CourseDetails.aspx</DependentUpon>
     </Compile>
+    <Compile Include="deep-learning-solutions-development.aspx.cs">
+      <DependentUpon>deep-learning-solutions-development.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="deep-learning-solutions-development.aspx.designer.cs">
+      <DependentUpon>deep-learning-solutions-development.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Default.aspx.cs">
       <DependentUpon>Default.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -117,7 +267,133 @@
     <Compile Include="Default.aspx.designer.cs">
       <DependentUpon>Default.aspx</DependentUpon>
     </Compile>
+    <Compile Include="devops-automation-azure.aspx.cs">
+      <DependentUpon>devops-automation-azure.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="devops-automation-azure.aspx.designer.cs">
+      <DependentUpon>devops-automation-azure.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DevOps.aspx.cs">
+      <DependentUpon>DevOps.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DevOps.aspx.designer.cs">
+      <DependentUpon>DevOps.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="infrastructure-automation-vmware.aspx.cs">
+      <DependentUpon>infrastructure-automation-vmware.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="infrastructure-automation-vmware.aspx.designer.cs">
+      <DependentUpon>infrastructure-automation-vmware.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Java.aspx.cs">
+      <DependentUpon>Java.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Java.aspx.designer.cs">
+      <DependentUpon>Java.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="K2 Five.aspx.cs">
+      <DependentUpon>K2 Five.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="K2 Five.aspx.designer.cs">
+      <DependentUpon>K2 Five.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="machine-learning-application-development.aspx.cs">
+      <DependentUpon>machine-learning-application-development.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="machine-learning-application-development.aspx.designer.cs">
+      <DependentUpon>machine-learning-application-development.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Microsoft Dynamics CRM.aspx.cs">
+      <DependentUpon>Microsoft Dynamics CRM.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Microsoft Dynamics CRM.aspx.designer.cs">
+      <DependentUpon>Microsoft Dynamics CRM.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="MS SQL Server.aspx.cs">
+      <DependentUpon>MS SQL Server.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="MS SQL Server.aspx.designer.cs">
+      <DependentUpon>MS SQL Server.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Nintex.aspx.cs">
+      <DependentUpon>Nintex.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Nintex.aspx.designer.cs">
+      <DependentUpon>Nintex.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="no-code-low-code-power-platform.aspx.cs">
+      <DependentUpon>no-code-low-code-power-platform.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="no-code-low-code-power-platform.aspx.designer.cs">
+      <DependentUpon>no-code-low-code-power-platform.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Office 365.aspx.cs">
+      <DependentUpon>Office 365.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Office 365.aspx.designer.cs">
+      <DependentUpon>Office 365.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PHP.aspx.cs">
+      <DependentUpon>PHP.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PHP.aspx.designer.cs">
+      <DependentUpon>PHP.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Power Virtual Agent.aspx.cs">
+      <DependentUpon>Power Virtual Agent.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Power Virtual Agent.aspx.designer.cs">
+      <DependentUpon>Power Virtual Agent.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Power-Automate.aspx.cs">
+      <DependentUpon>Power-Automate.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Power-Automate.aspx.designer.cs">
+      <DependentUpon>Power-Automate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="power-apps.aspx.cs">
+      <DependentUpon>power-apps.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="power-apps.aspx.designer.cs">
+      <DependentUpon>power-apps.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="power-bi.aspx.cs">
+      <DependentUpon>power-bi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="power-bi.aspx.designer.cs">
+      <DependentUpon>power-bi.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="robotic-process-automation-power-platform.aspx.cs">
+      <DependentUpon>robotic-process-automation-power-platform.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="robotic-process-automation-power-platform.aspx.designer.cs">
+      <DependentUpon>robotic-process-automation-power-platform.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="robotic-process-automation-uipath.aspx.cs">
+      <DependentUpon>robotic-process-automation-uipath.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="robotic-process-automation-uipath.aspx.designer.cs">
+      <DependentUpon>robotic-process-automation-uipath.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Services.aspx.cs">
       <DependentUpon>Services.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -125,7 +401,35 @@
     <Compile Include="Services.aspx.designer.cs">
       <DependentUpon>Services.aspx</DependentUpon>
     </Compile>
+    <Compile Include="sharepoint-application-development-maintenance.aspx.cs">
+      <DependentUpon>sharepoint-application-development-maintenance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sharepoint-application-development-maintenance.aspx.designer.cs">
+      <DependentUpon>sharepoint-application-development-maintenance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="sharepoint-online.aspx.cs">
+      <DependentUpon>sharepoint-online.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="sharepoint-online.aspx.designer.cs">
+      <DependentUpon>sharepoint-online.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UiPath.aspx.cs">
+      <DependentUpon>UiPath.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UiPath.aspx.designer.cs">
+      <DependentUpon>UiPath.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Utility.cs" />
+    <Compile Include="VMware.aspx.cs">
+      <DependentUpon>VMware.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="VMware.aspx.designer.cs">
+      <DependentUpon>VMware.aspx</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Content Include="aenexai.Master" />
