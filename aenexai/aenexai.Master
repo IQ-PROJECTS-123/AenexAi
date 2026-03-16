@@ -3,7 +3,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head runat="server">
-    <title>AenexAI – Smart Digital & Software Solutions</title>
+    <title>AenexAI</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="Img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Img/favicon-16x16.png">
+    <link rel="manifest" href="Img/site.webmanifest">
+    <link rel="shortcut icon" href="Img/favicon.ico">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="AenexAI provides web development, software solutions, AI automation and digital services." />
@@ -27,43 +32,29 @@
 <body class="bg-white text-gray-800">
     <form id="form1" runat="server">
         <!-- TOP BAR -->
-        <div class="bg-gray-200 text-gray-700 text-sm">
+        <div class="bg-[#166EA0] text-white text-sm">
             <div class="max-w-7xl mx-auto px-6 py-2 flex justify-between items-center">
 
                 <!-- Left Section -->
                 <div class="flex items-center space-x-6">
-
-                    <!-- Login -->
-                    <a href="#" class="flex items-center gap-2 hover:text-black">
-                        <i class="fas fa-lock"></i>
-                        <span>Students Login</span>
-                    </a>
-
                     <!-- Email -->
-                    <a href="mailto:info@aenexai.com" class="flex items-center gap-2 hover:text-black">
+                    <a href="mailto:info@aenexai.com" class="flex items-center gap-2 hover:text-gray-200">
                         <i class="fas fa-envelope"></i>
                         <span>info@aenexai.com</span>
                     </a>
-
-                    <!-- Phone -->
-                    <a href="tel:+919555580458" class="flex items-center gap-2 hover:text-black">
-                        <i class="fas fa-phone"></i>
-                        <span>+91-955-558-0458</span>
-                    </a>
-
                 </div>
 
                 <!-- Right Section Social Icons -->
-                <div class="flex items-center space-x-4 text-gray-600">
+                <div class="flex items-center space-x-4 text-white">
 
-                    <a href="#"><i class="fab fa-facebook-f hover:text-blue-600"></i></a>
-                    <a href="#"><i class="fab fa-google-plus-g hover:text-red-500"></i></a>
-                    <a href="#"><i class="fab fa-twitter hover:text-blue-400"></i></a>
-                    <a href="#"><i class="fab fa-linkedin-in hover:text-blue-700"></i></a>
-                    <a href="#"><i class="fab fa-pinterest hover:text-red-600"></i></a>
-                    <a href="#"><i class="fab fa-skype hover:text-blue-500"></i></a>
-                    <a href="#"><i class="fab fa-vimeo-v hover:text-blue-400"></i></a>
-                    <a href="#"><i class="fab fa-youtube hover:text-red-600"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f hover:text-gray-200"></i></a>
+                    <a href="#"><i class="fab fa-google-plus-g hover:text-gray-200"></i></a>
+                    <a href="#"><i class="fab fa-twitter hover:text-gray-200"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in hover:text-gray-200"></i></a>
+                    <a href="#"><i class="fab fa-pinterest hover:text-gray-200"></i></a>
+                    <a href="#"><i class="fab fa-skype hover:text-gray-200"></i></a>
+                    <a href="#"><i class="fab fa-vimeo-v hover:text-gray-200"></i></a>
+                    <a href="#"><i class="fab fa-youtube hover:text-gray-200"></i></a>
 
                 </div>
 
@@ -110,7 +101,7 @@
 
                 <!-- BRAND -->
                 <div>
-                    <img src="~/Img/Logo_Ai.png" runat="server" class="h-12 object-contain">
+                    <img src="~/Img/Logo_Ai.png" runat="server" class="h-10 object-contain">
                     <p class="text-gray-400 mb-6">AenexAI builds intelligent AI-driven platforms, enterprise automation systems,and scalable digital solutions that accelerate business growth.</p>
                     <div class="flex gap-4">
                         <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-800 hover:bg-blue-600 transition">

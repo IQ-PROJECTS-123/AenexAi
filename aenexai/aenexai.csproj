@@ -86,11 +86,19 @@
     <Content Include="Default.aspx" />
     <Content Include="devops-automation-azure.aspx" />
     <Content Include="DevOps.aspx" />
+    <Content Include="Img\A.png" />
+    <Content Include="Img\A1.png" />
+    <Content Include="Img\A2.png" />
+    <Content Include="Img\A3.png" />
     <Content Include="Img\Ai!.jpg" />
+    <Content Include="Img\Ai.jpg" />
     <Content Include="Img\Ai2.jpg" />
     <Content Include="Img\AI3.jpg" />
     <Content Include="Img\Ai5.jpg" />
     <Content Include="Img\AI_pic.png" />
+    <Content Include="Img\android-chrome-192x192.png" />
+    <Content Include="Img\android-chrome-512x512.png" />
+    <Content Include="Img\apple-touch-icon.png" />
     <Content Include="Img\cource\360.jpg" />
     <Content Include="Img\cource\9.jpg" />
     <Content Include="Img\cource\asp-net-mvc-logo-net.jpg" />
@@ -116,6 +124,10 @@
     <Content Include="Img\cource\UiPath.png" />
     <Content Include="Img\cource\VM.jpg" />
     <Content Include="Img\cource\vmware.png" />
+    <Content Include="Img\favicon-16x16.png" />
+    <Content Include="Img\favicon-32x32.png" />
+    <Content Include="Img\favicon.ico" />
+    <Content Include="Img\favicon.png" />
     <Content Include="Img\HeroAi.jpg" />
     <Content Include="Img\LOGO.png" />
     <Content Include="Img\LOGO1.png" />
@@ -433,6 +445,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="aenexai.Master" />
+    <Content Include="Img\site.webmanifest" />
     <None Include="packages.config" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>

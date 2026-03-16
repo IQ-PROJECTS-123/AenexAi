@@ -1,56 +1,33 @@
-﻿<%@ Page Title="Artificial Intelligence Application Development & Maintenance"
-    Language="C#"
-    MasterPageFile="~/aenexai.Master"
-    AutoEventWireup="true"
-    CodeBehind="ai-application-development-maintenance.aspx.cs"
-    Inherits="aenexai.ai_application_development_maintenance" %>
-
+﻿<%@ Page Title="Artificial Intelligence Application Development & Maintenance" Language="C#" MasterPageFile="~/aenexai.Master" AutoEventWireup="true" CodeBehind="ai-application-development-maintenance.aspx.cs" Inherits="aenexai.ai_application_development_maintenance" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
-    <!-- SEO -->
     <meta name="description" content="Artificial Intelligence Application Development & Maintenance services including AI model development, deployment, optimization, monitoring, and enterprise AI support." />
     <meta name="keywords" content="AI Application Development, AI Maintenance, Machine Learning Services, Enterprise AI Solutions" />
 </asp:Content>
 
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
 
-    <!-- ================= HERO (ONLY IMAGE HERE) ================= -->
     <section class="bg-gradient-to-br from-slate-950 via-slate-900 to-black py-20">
         <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
 
             <div>
                 <h1 class="text-4xl md:text-5xl font-bold text-sky-400 mb-6">Artificial Intelligence Application Development & Maintenance
                 </h1>
-                <p class="text-lg text-slate-300 leading-relaxed">
-                    We design, develop, deploy, and maintain intelligent AI-driven applications that empower
-                enterprises with automation, predictive insights, and data-driven decision making.
-                </p>
+                <p class="text-lg text-slate-300 leading-relaxed"> We design, develop, deploy, and maintain intelligent AI-driven applications that empower enterprises with automation, predictive insights, and data-driven decision making. </p>
             </div>
 
             <div class="text-center">
                 <!-- HERO IMAGE -->
-                <img src="/assets/img/ai-hero.png"
-                    alt="AI Application Development"
-                    class="w-full max-w-md mx-auto rounded-2xl shadow-lg" />
+                <img src="/Img/Ai.jpg" alt="AI Application Development" class="w-full max-w-md mx-auto rounded-2xl shadow-lg" />
             </div>
 
         </div>
     </section>
-
-    <!-- ================= OVERVIEW ================= -->
     <section class="py-20 bg-slate-950">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-3xl font-semibold text-cyan-400 border-l-4 border-cyan-400 pl-4 mb-6">Service Overview
-            </h2>
-            <p class="text-slate-300 leading-relaxed max-w-5xl">
-                Artificial Intelligence Application Development & Maintenance focuses on building scalable,
-            secure, and high-performance AI solutions tailored to business needs. From machine learning
-            model creation to continuous optimization and monitoring, we ensure your AI applications
-            remain accurate, efficient, and future-ready.
-            </p>
+            <h2 class="text-3xl font-semibold text-cyan-400 border-l-4 border-cyan-400 pl-4 mb-6">Service Overview </h2>
+            <p class="text-slate-300 leading-relaxed max-w-5xl"> Artificial Intelligence Application Development & Maintenance focuses on building scalable,secure, and high-performance AI solutions tailored to business needs. From machine learning model creation to continuous optimization and monitoring, we ensure your AI applications remain accurate, efficient, and future-ready.</p>
         </div>
     </section>
-
-    <!-- ================= KEY CAPABILITIES ================= -->
     <section class="py-20 bg-slate-900">
         <div class="max-w-7xl mx-auto px-6">
             <h2 class="text-3xl font-semibold text-cyan-400 border-l-4 border-cyan-400 pl-4 mb-12">Key Capabilities
@@ -89,13 +66,9 @@
             </div>
         </div>
     </section>
-
-    <!-- ================= USE CASES ================= -->
     <section class="py-20 bg-slate-950">
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="text-3xl font-semibold text-cyan-400 border-l-4 border-cyan-400 pl-4 mb-12">Business Use Cases
-            </h2>
-
+            <h2 class="text-3xl font-semibold text-cyan-400 border-l-4 border-cyan-400 pl-4 mb-12">Business Use Cases </h2>
             <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
                 <div class="bg-slate-900 p-6 rounded-xl border border-slate-800">
                     <h3 class="text-sky-300 font-semibold mb-2">Predictive Analytics</h3>

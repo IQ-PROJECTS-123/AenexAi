@@ -23,7 +23,7 @@
                         <p>
                             Microsoft Power BI is a powerful business intelligence and data
                         analytics platform that helps organizations transform raw data
-                        into meaningful insights through interactive dashboards and reports.s
+                        into meaningful insights through interactive dashboards and reports.
                         </p>
 
                         <p>
